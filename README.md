@@ -1,0 +1,2 @@
+# Study-
+Easy study plan 
